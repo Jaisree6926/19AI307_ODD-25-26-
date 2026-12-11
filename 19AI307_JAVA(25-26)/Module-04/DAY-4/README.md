@@ -32,8 +32,8 @@ To write a Java program to demonstrate the **Abstract Factory Design Pattern** b
 ```java
 /*
 Program to implement Abstract Factory Pattern using Java
-Developed by: AJITH A
-RegisterNumber: 212224230012
+Developed by: Jaisree B
+RegisterNumber: 212224230100
 */
 ```
 ```
